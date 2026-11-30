@@ -1,0 +1,14 @@
+{
+  "primary": {
+    "size": 8192,
+    "sha256": "2d2974af597746148273e4b3cd9197fba76dae08e7e56802e42439d01c9b8e13"
+  },
+  "log1": {
+    "size": 1536,
+    "sha256": "01e46ca7b59386c607a63ff9e498665766347a6564fbff797e8ac5d03d883f75"
+  },
+  "log2": {
+    "size": 1536,
+    "sha256": "ed6fca5fb6da2c24489e98e1a297aa1a9f6761ba64c1ba45b0237446e277aed7"
+  }
+}

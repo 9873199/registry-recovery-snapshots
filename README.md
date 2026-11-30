@@ -20,6 +20,31 @@ pip install dissect.regf
 
 This module is also automatically installed if you install the `dissect` package.
 
+## Read-only hive recovery
+
+Modern Windows registry transaction logs (`HvLE`, used by `.LOG1` and `.LOG2`) can be validated and replayed into an
+independent in-memory view:
+
+```python
+from dissect.regf import RecoveryStatus, recover_hive
+
+with open("NTUSER.DAT", "rb") as hive, open("NTUSER.DAT.LOG1", "rb") as log1, open("NTUSER.DAT.LOG2", "rb") as log2:
+    result = recover_hive(hive, log1, log2, log_names=["NTUSER.DAT.LOG1", "NTUSER.DAT.LOG2"])
+
+if result.status is RecoveryStatus.RECOVERED:
+    report = result.report
+    print(report.last_sequence, report.safe_hive_bins_data_size)
+    print(result.hive.open("Software"))
+```
+
+`recover_hive_files("NTUSER.DAT", "NTUSER.DAT.LOG1", "NTUSER.DAT.LOG2")` is the path-based equivalent and opens every
+evidence file with `rb`.
+
+Recovery never writes to the supplied streams and never closes them. A view is only published after the complete selected
+HvLE chain passes pairing, sequence, hash and dirty-page range checks. Legacy `DIRT` logs report
+`RecoveryStatus.UNSUPPORTED`. Structural issues found after replay are kept separate in
+`result.report.structure`, together with the byte ranges that passed hive bin and cell validation.
+
 ## Build and test instructions
 
 This project uses `tox` to build source and wheel distributions. Run the following command from the root folder to build
