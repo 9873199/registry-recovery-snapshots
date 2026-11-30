@@ -1,0 +1,247 @@
+{
+  "checks": [
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "normal status",
+      "actual": "recovered",
+      "expected": "recovered",
+      "passed": true
+    },
+    {
+      "name": "chain order",
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "name": "overlap uses final generation",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "recovered digest matches bytes",
+      "actual": "d2558fc9abe898a944c79090dfced25d86bff3042052cbff4b91d74c383cb3cc",
+      "expected": "d2558fc9abe898a944c79090dfced25d86bff3042052cbff4b91d74c383cb3cc",
+      "passed": true
+    },
+    {
+      "name": "provenance sequence",
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "log argument order does not change view",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "short reads yield same view",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "truncated no partial view",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "corrupt no partial view",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "missing predecessor no partial view",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "gap no partial view",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "conflict no partial view",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "old format explicit unsupported",
+      "actual": "unsupported",
+      "expected": "unsupported",
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "cycle reported",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "cycle not declared structurally valid",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "clearly stale sequence can be ignored",
+      "actual": "recovered",
+      "expected": "recovered",
+      "passed": true
+    }
+  ],
+  "passed": 38,
+  "failed": 0,
+  "system_registry_accessed": false
+}

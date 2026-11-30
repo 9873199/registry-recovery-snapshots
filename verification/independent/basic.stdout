@@ -1,0 +1,39 @@
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS normal status: recovered
+PASS chain order: [1, 2]
+PASS overlap uses final generation: 3
+PASS recovered digest matches bytes: d2558fc9abe898a944c79090dfced25d86bff3042052cbff4b91d74c383cb3cc
+PASS provenance sequence: [1, 2]
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS log argument order does not change view: True
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS short reads yield same view: True
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS truncated no partial view: True
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS corrupt no partial view: True
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS missing predecessor no partial view: True
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS gap no partial view: True
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS conflict no partial view: True
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS old format explicit unsupported: unsupported
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS cycle reported: True
+PASS cycle not declared structurally valid: False
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+PASS clearly stale sequence can be ignored: recovered
+Summary: 38 passed, 0 failed

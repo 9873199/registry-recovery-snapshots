@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "name": "all source streams remain open",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "source byte hashes unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "half-range ambiguity withholds recovered view",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    },
+    {
+      "name": "half-range ambiguity not success",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    }
+  ],
+  "passed": 2,
+  "failed": 2,
+  "system_registry_accessed": false
+}

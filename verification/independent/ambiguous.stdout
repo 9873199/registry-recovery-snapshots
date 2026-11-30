@@ -1,0 +1,6 @@
+PASS all source streams remain open: True
+PASS source byte hashes unchanged: True
+FAIL half-range ambiguity withholds recovered view: False
+FAIL half-range ambiguity not success: False
+Observed status: recovered chain: [1]
+Summary: 2 passed, 2 failed

@@ -1,0 +1,19 @@
+{
+  "reviewer": "Codex (AI-assisted)",
+  "score": 3,
+  "defects": [
+    {
+      "file": "dissect/regf/recovery.py",
+      "functions": [
+        "_is_after",
+        "_select_chain"
+      ],
+      "trigger": "Valid matching logs with sequence 1 and 0x80000001, exactly half the uint32 serial space apart.",
+      "actual": "Reports recovered and publishes sequence 1 only, silently treating the incomparable second log as old.",
+      "impact": "An unprovable ordering is presented as complete recovery, contrary to explicit fail-closed ordering requirement.",
+      "process_gap": "Added recovery tests cover ordinary missing/gapped/conflicting sequences but no half-range serial ambiguity."
+    }
+  ],
+  "positive_evidence": "38 independent checks passed, including unchanged source hashes, open short-read streams, reversed arguments, overlap, corruption/truncation, duplicate conflict, legacy unsupported and cell cycle; all 29 repository tests passed.",
+  "fixture_scope": "In-memory synthetic hive and HvLE bytes constructed by documented fixture builder. No system registry, mount or user configuration accessed."
+}
